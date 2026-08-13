@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - RZ Consulting QuickBooks Integration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="sub">RZ Consulting - QuickBooks Integration</p>
+  <nav>
+    <a href="index.html">Overview</a>
+    <a href="eula.html">End-User Licence Agreement</a>
+  </nav>
+</header>
+
+<p>
+  This policy describes how the RZ Consulting QuickBooks Integration ("the
+  application") handles information. The application is operated by Richard
+  Zakrzewski, RZ Consulting, Ontario, Canada ("we", "us").
+</p>
+
+<h2>1. Who uses this application</h2>
+<p>
+  The application is private. It is used by one person - the owner of the
+  accounting records it reads - and is not offered to the public, not
+  distributed and not listed on the Intuit App Store. There are no user
+  accounts and no sign-up.
+</p>
+
+<h2>2. What the application accesses</h2>
+<p>
+  With the account owner's explicit authorisation, granted in a browser
+  through Intuit's OAuth 2.0 consent screen, the application reads accounting
+  data from a QuickBooks Online company. That data can include:
+</p>
+<ul>
+  <li>Transactions - invoices, bills, payments, deposits, journal entries and their amounts, dates and descriptions.</li>
+  <li>Reference records - the chart of accounts, and customer and vendor records, which may contain names, addresses, telephone numbers and email addresses of the account owner's business contacts.</li>
+  <li>Reports - general ledger, trial balance, sales tax summaries and similar.</li>
+</ul>
+<p>
+  Every request the application makes to Intuit is an HTTP GET. It has no code
+  path that creates, changes or deletes anything in QuickBooks Online.
+</p>
+
+<h2>3. Information collected from visitors to this website</h2>
+<p>
+  This website is a set of static pages. It sets no cookies, runs no analytics
+  and contains no tracking of any kind. It is hosted on GitHub Pages, and
+  GitHub may record standard server request logs, including IP addresses, as
+  described in GitHub's own privacy statement. We do not receive, read or
+  retain those logs.
+</p>
+
+<h2>4. How information is stored</h2>
+<ul>
+  <li>Accounting data pulled from QuickBooks Online is written to files on a single Windows workstation controlled by the operator. It is not uploaded anywhere.</li>
+  <li>Intuit OAuth credentials and tokens are encrypted at rest using the Windows Data Protection API, scoped to the operator's Windows account.</li>
+  <li>All communication with Intuit uses HTTPS. The OAuth callback runs over TLS on the loopback interface and is not reachable from any network.</li>
+</ul>
+
+<h2>5. Sharing</h2>
+<p>
+  We do not sell, rent, trade or otherwise disclose accounting data to anyone.
+  No third-party service, analytics provider, advertiser or model provider
+  receives it. The only external party in the data path is Intuit, which is
+  the source of the data.
+</p>
+
+<h2>6. Retention and deletion</h2>
+<p>
+  Accounting records are retained for as long as the operator's legal record
+  keeping obligations require, which in Canada is generally six years. The
+  account owner may revoke the application's access at any time from the
+  Intuit account settings, which stops all further access immediately. On
+  request, locally stored copies will be deleted, subject to any retention
+  the law requires.
+</p>
+
+<h2>7. Security</h2>
+<p>
+  Access is limited to the operator's own workstation and Windows account.
+  Credentials are encrypted at rest, transport is HTTPS only, and the
+  application holds no credential in plain text once authorisation has
+  completed. No system is perfectly secure, and we make no guarantee beyond
+  the measures described here.
+</p>
+
+<h2>8. Children</h2>
+<p>
+  The application is a business bookkeeping tool. It is not directed at
+  children and does not knowingly handle any information relating to them.
+</p>
+
+<h2>9. Changes</h2>
+<p>
+  Any change to this policy will be published on this page, with the date
+  below updated.
+</p>
+
+<h2>10. Contact</h2>
+<p>
+  Richard Zakrzewski, RZ Consulting, Ontario, Canada -
+  <a href="mailto:richard_zak@hotmail.com">richard_zak@hotmail.com</a>
+</p>
+
+<p class="updated">Last updated 12 August 2026.</p>
+</main>
+</body>
+</html>

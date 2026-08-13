@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RZ Consulting - QuickBooks Integration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>RZ Consulting - QuickBooks Integration</h1>
+  <p class="sub">A private bookkeeping integration. Not a public product.</p>
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="eula.html">End-User Licence Agreement</a>
+  </nav>
+</header>
+
+<p>
+  This application is a private integration operated by RZ Consulting for its
+  own accounting records. It reads accounting data from QuickBooks Online
+  through the Intuit Accounting API and stores it on a single workstation
+  under the operator's control.
+</p>
+
+<h2>Who can use it</h2>
+<p>
+  One person: the owner of the books it reads. It is not distributed, not sold,
+  not published to the Intuit App Store, and has no user accounts, sign-up or
+  customer-facing surface of any kind.
+</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Authorises against one QuickBooks Online company at a time, by explicit consent in a browser.</li>
+  <li>Reads transactions, reference records and reports. Every request it makes is an HTTP GET.</li>
+  <li>Writes what it reads to local files, so the records can be checked and reconciled offline.</li>
+  <li>Verifies the ledger it pulled is complete before anything downstream uses it.</li>
+</ul>
+
+<h2>What it does not do</h2>
+<ul>
+  <li>It never writes to QuickBooks. The client refuses any method other than GET.</li>
+  <li>It does not send accounting data to any third party.</li>
+  <li>It has no advertising, analytics or tracking.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>
+  Richard Zakrzewski, RZ Consulting, Ontario, Canada -
+  <a href="mailto:richard_zak@hotmail.com">richard_zak@hotmail.com</a>
+</p>
+
+<p class="updated">Last updated 12 August 2026.</p>
+</main>
+</body>
+</html>
